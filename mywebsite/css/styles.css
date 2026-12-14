@@ -28,7 +28,7 @@ time, mark, audio, video {
 	font-size: 100%;
 	font: inherit;
 	vertical-align: baseline;
-	font-family:  "Arvo", serif;
+	font-family:  'arvo-regular', serif;
 	color: #787878;
 }
 /* HTML5 display-role reset for older browsers */
